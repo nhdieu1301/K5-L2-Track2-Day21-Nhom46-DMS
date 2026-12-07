@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,f0..479,pass,,"480/480 frames valid schema enums, 0 SCHEMA_ENUM/MISSING_FIELD",D,2026-12-08,68483fe04394
+A,A2,g01-c1,f0..479,pass,,"Eye open/half/closed consistent with EAR (f24/f292=0.00, f143 L=0.00/R=0.34); asymmetric f140..147",D,2026-12-08,68483fe04394
+A,A3,g01-c1,f0..479,pass,,No glasses/mask occlusion in c1; asymmetric eyes marked unknown+asymmetric,D,2026-12-08,68483fe04394
+A,A4,g01-c1,g01-c1.mp4,pass,,Modality recorded as synthetic_rgb in clips.csv,D,2026-12-08,68483fe04394
+A,A5,g01-c1,"f140..147,467..479",pass,REVIEW_FLAG-9b8927073b,Fixed REVIEW_FLAG at f467; can_review=true + review_reason set for asymmetric & partial_event,D,2026-12-08,68483fe04394
+A,A6,g01-c1,3 anchors (150 pts),pass,,"All 3 synthetic anchors have 7 clusters, 50 IDs, 1 group; 0 landmark flags",D,2026-12-08,68483fe04394
+A,A7,g01-c1,3 anchors (150 pts),pass,,"Bonus A Geometry 0 flags; overlap c1 vs c1-r2 0 errors, NME=0.00589",D,2026-12-08,68483fe04394
+A,A8,g01-c1,drv-g01,pass,,"driver_id=drv-g01, role=driver, license_id=CC0-synthetic, permission_ref=perm-synth-0001",D,2026-12-08,68483fe04394
+B,B1,g01-c1,3 events,pass,,"All events within 0..479 (18..33, 278..293, 468..479); 0 EVENT_RANGE",D,2026-12-08,68483fe04394
+B,B2,g01-c1,3 events,pass,EVENT_DURATION-af1e991e14,Confirmed eyes_closed 16f/16f (>=16f); yawn 29f (<30f)->false; f468..479 (12f) pending partial,D,2026-12-08,68483fe04394
+B,B3,g01-c1,2 confirmed,pass,,"A vs D overlap F1=1.0, start_err=0, end_err=0 (<=3f tolerance)",D,2026-12-08,68483fe04394
+B,B4,g01-c1,2 confirmed,pass,,"0 FP, 0 FN against overlap; 0 EVENT_STATE_CONFLICT",D,2026-12-08,68483fe04394
+B,B5,g01-c1,f0..479,pass,,0 EVENT_OVERLAP; export saved cleanly with 480 frames,D,2026-12-08,68483fe04394
+B,B6,g01-c1,"f140..147,468..479",pass,EVENT_DURATION-af1e991e14,Partial event f468..479 marked pending with review_reason=partial_event,D,2026-12-08,68483fe04394
+B,B7,g01-c1,day21-g01-state-g01-c1.zip,pass,,Normalized events match sanitized export; guideline_version=dms-lab-v1.1,D,2026-12-08,68483fe04394
+A,A6,g01-c1r,g01-c1r_lapa (50 pts),pass,BAD_GROUP-38647caad4,Fixed split groups 6+7 -> single group 9; longmayphai/matphai outside+pose; 0 errors in after,D,2026-12-08,68483fe04394
+A,A7,g01-c1r,g01-c1r_lapa (50 pts),pass,,"Bonus A Geometry 0 flags; target face near (336,348) labeled",D,2026-12-08,68483fe04394
+A,A8,g01-c1r,g01-c1r-drv,pass,,"role=driver, LaPa-non-commercial-teaching / lapa-licence-teaching; image not committed",D,2026-12-08,68483fe04394
+A,A1,g01-c2,f0..479,pass,,"480/480 frames valid schema enums (472 observed, 8 outside); 0 errors",E,2026-12-08,68483fe04394
+A,A2,g01-c2,f0..479,pass,,"Short blink f331..337 (7f) closed, EAR on anchors 0.277-0.405 matches open state",E,2026-12-08,68483fe04394
+A,A3,g01-c2,f118..125,pass,,Out-of-frame segment f118..125 marked track outside (no forward-fill),E,2026-12-08,68483fe04394
+A,A4,g01-c2,g01-c2.mp4,pass,,Modality recorded honestly as simulated_gray (never labeled NIR),E,2026-12-08,68483fe04394
+A,A5,g01-c2,f0..479,pass,,"0 UNKNOWN_NO_REASON, 0 REVIEW_FLAG",E,2026-12-08,68483fe04394
+A,A6,g01-c2,3 anchors (150 pts),pass,,"All 3 anchors have face_uid=g01-c2-drv, 7 clusters, 50 IDs, 1 group",E,2026-12-08,68483fe04394
+A,A7,g01-c2,3 anchors (150 pts),pass,,Bonus A Geometry 0 flags; Bonus C EAR 0 mismatch flags,E,2026-12-08,68483fe04394
+A,A8,g01-c2,drv-g01,pass,,"driver_id=drv-g01, role=driver, license_id=CC0-synthetic, permission_ref=perm-synth-0001",E,2026-12-08,68483fe04394
+B,B1,g01-c2,0 events,pass,,0 EVENT_RANGE; track outside f118..125 has events=unknown,E,2026-12-08,68483fe04394
+B,B2,g01-c2,"f267..295,331..337",pass,,gaze=phone 29f (<30f)->false; blink 7f (<16f)->false; verified boundaries,E,2026-12-08,68483fe04394
+B,B3,g01-c2,f267..295,pass,,Boundary frames 266 & 296 verified on CVAT; 0 boundary errors,E,2026-12-08,68483fe04394
+B,B4,g01-c2,f0..479,pass,,0 EVENT_STATE_CONFLICT; no missed >=30f phone or >=16f eyes_closed events,E,2026-12-08,68483fe04394
+B,B5,g01-c2,f0..479,pass,,0 EVENT_OVERLAP; export saved cleanly with 480 frames,E,2026-12-08,68483fe04394
+B,B6,g01-c2,f118..125,pass,,Track outside f118..125 properly yields unknown events without bridging,E,2026-12-08,68483fe04394
+B,B7,g01-c2,day21-g01-state-g01-c2.zip,pass,,Normalized states/events consistent with sanitized export; dms-lab-v1.1,E,2026-12-08,68483fe04394
+A,A6,g01-c2r,g01-c2r_lapa (50 pts),pass,VISIBILITY_MIN-b4e10728cc,Fixed eyebrows to visible; mattrai/matphai kept occluded+sunglasses (reviewed false_positive),E,2026-12-08,68483fe04394
+A,A7,g01-c2r,g01-c2r_lapa (50 pts),pass,,"Bonus A Geometry 0 flags; target face near (262,302) labeled",E,2026-12-08,68483fe04394
+A,A8,g01-c2r,g01-c2r-drv,pass,,"face_uid=g01-c2r-drv, role=driver, LaPa-non-commercial-teaching; image not committed",E,2026-12-08,68483fe04394
+A,A1,g01-c3,f0..479,pass,,480/480 frames valid schema enums; 0 errors,E,2026-12-08,68483fe04394
+A,A2,g01-c3,"f15..29,95,170",pass,,15f eye=closed (<16f) verified; EAR f95 (0.31/0.31) & f170 (None/0.29) match states,E,2026-12-08,68483fe04394
+A,A3,g01-c3,"f70..99,164..177,217..246,349..381",pass,,Fixed all 107 occluded frames: no guessing under mask/hand/sunglasses; events=unknown,E,2026-12-08,68483fe04394
+A,A4,g01-c3,g01-c3.mp4,pass,,Modality recorded as synthetic_rgb in clips.csv,E,2026-12-08,68483fe04394
+A,A5,g01-c3,107 occluded frames,pass,,Fixed in after: review_reason=occlusion & can_review=true on all 4 occluded segments,E,2026-12-08,68483fe04394
+A,A6,g01-c3,3 anchors (150 pts),pass,OUTSIDE_REASON-54f5509584,Fixed f00095 moingoai/moitrong/songmui visibility_reason=mask; 0 flags in after,E,2026-12-08,68483fe04394
+A,A7,g01-c3,3 anchors (150 pts),pass,,Bonus A Geometry 0 flags; Bonus C EAR=None on occluded/outside eyes,E,2026-12-08,68483fe04394
+A,A8,g01-c3,drv-g01,pass,,"driver_id=drv-g01, role=driver, license_id=CC0-synthetic, permission_ref=perm-synth-0001",E,2026-12-08,68483fe04394
+B,B1,g01-c3,1 event,pass,,yawn f282..311 inside 0..479; 0 EVENT_RANGE,E,2026-12-08,68483fe04394
+B,B2,g01-c3,"f15..29,282..311",pass,,yawn 30f (>=30f) confirmed; eyes_closed 15f (<16f) properly false,E,2026-12-08,68483fe04394
+B,B3,g01-c3,f282..311,pass,,"yawn_event true at f282, false at f312 (end+1); 0 EVENT_STATE_CONFLICT",E,2026-12-08,68483fe04394
+B,B4,g01-c3,1 confirmed,pass,,0 missed/extra events; 0 EVENT_STATE_CONFLICT,E,2026-12-08,68483fe04394
+B,B5,g01-c3,f0..479,pass,,0 EVENT_OVERLAP; export saved cleanly with 480 frames,E,2026-12-08,68483fe04394
+B,B6,g01-c3,107 occluded frames,pass,,yawn_event/eyes_closed_event/phone_event set to unknown across all occluded segments,E,2026-12-08,68483fe04394
+B,B7,g01-c3,day21-g01-state-g01-c3.zip,pass,,Normalized events/unknown match sanitized after export; dms-lab-v1.1,E,2026-12-08,68483fe04394
+A,A6,g01-c3r,g01-c3r_lapa (50 pts),pass,,"face_uid=g01-c3r-drv, 7 clusters, 50/50 visible points, 1 group; 0 flags",E,2026-12-08,68483fe04394
+A,A7,g01-c3r,g01-c3r_lapa (50 pts),pass,,"Bonus A Geometry 0 flags; Bonus C EAR L=0.226/R=0.206; face near (343,394)",E,2026-12-08,68483fe04394
+A,A8,g01-c3r,g01-c3r-drv,pass,,"face_uid=g01-c3r-drv, role=driver, LaPa-non-commercial-teaching; image not committed",E,2026-12-08,68483fe04394

@@ -1,0 +1,276 @@
+{
+  "reference": "work/after",
+  "prediction": "work/overlap",
+  "intersect": true,
+  "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
+  "states": {
+    "fields": {
+      "eye_left": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 55,
+          "half->half": 33,
+          "open->open": 392
+        }
+      },
+      "eye_right": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 47,
+          "half->half": 33,
+          "open->open": 400
+        }
+      },
+      "eye": {
+        "n": 472,
+        "excluded_ref_unknown": 8,
+        "unknown_agreement": 8,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "half": 1.0,
+          "open": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 47,
+          "half->half": 33,
+          "open->open": 392
+        }
+      },
+      "mouth": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "closed": 1.0,
+          "talk": 1.0,
+          "yawn": 1.0
+        },
+        "per_class_recall": {
+          "closed": 1.0,
+          "talk": 1.0,
+          "yawn": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "closed->closed": 412,
+          "talk->talk": 39,
+          "yawn->yawn": 29
+        }
+      },
+      "head": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "front": 1.0
+        },
+        "per_class_recall": {
+          "front": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "front->front": 480
+        }
+      },
+      "gaze": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 0.8541666666666666,
+        "macro_f1": 0.9213483146067416,
+        "per_class_f1": {
+          "road": 0.9213483146067416
+        },
+        "per_class_recall": {
+          "road": 0.8541666666666666
+        },
+        "cohen_kappa": 0.0,
+        "confusion": {
+          "road->road": 410,
+          "road->unknown": 70
+        }
+      },
+      "yawn_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "false": 1.0
+        },
+        "per_class_recall": {
+          "false": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "false->false": 480
+        }
+      },
+      "eyes_closed_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "false": 1.0,
+          "true": 1.0
+        },
+        "per_class_recall": {
+          "false": 1.0,
+          "true": 1.0
+        },
+        "cohen_kappa": 1.0,
+        "confusion": {
+          "false->false": 436,
+          "true->true": 44
+        }
+      },
+      "phone_event": {
+        "n": 480,
+        "excluded_ref_unknown": 0,
+        "unknown_agreement": 0,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
+        "per_class_f1": {
+          "false": 1.0
+        },
+        "per_class_recall": {
+          "false": 1.0
+        },
+        "cohen_kappa": null,
+        "confusion": {
+          "false->false": 480
+        }
+      }
+    },
+    "frames": 480,
+    "frames_any_error": 70,
+    "frame_error_rate": 0.14583333333333334
+  },
+  "events": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "boundary_violations": 0,
+    "event_error_rate": 0.0,
+    "n_units": 2,
+    "pairs": [
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          18,
+          33
+        ],
+        "pred": [
+          18,
+          33
+        ],
+        "tiou": 1.0,
+        "tiou_frac": "1/1",
+        "start_err": 0,
+        "end_err": 0,
+        "boundary_ok": true
+      },
+      {
+        "clip_id": "g01-c1",
+        "event": "eyes_closed",
+        "ref": [
+          278,
+          293
+        ],
+        "pred": [
+          278,
+          293
+        ],
+        "tiou": 1.0,
+        "tiou_frac": "1/1",
+        "start_err": 0,
+        "end_err": 0,
+        "boundary_ok": true
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [],
+    "excluded": {
+      "ref_pending": 1,
+      "pred_pending": 1
+    },
+    "tiou_threshold": 0.5,
+    "tolerance_frames": 3,
+    "excluded_endpoints": 0
+  },
+  "landmarks": {
+    "faces_ref": 3,
+    "faces_pred_matched": 3,
+    "points_expected": 150,
+    "missing": 0,
+    "status_errors": 0,
+    "evaluable_coords": 150,
+    "within_tolerance": 150,
+    "coord_errors": 0,
+    "point_errors": 0,
+    "point_error_rate": 0.0,
+    "nme": 0.00589058607165116,
+    "nme_n": 150,
+    "status_confusion": {
+      "visible->visible": 150
+    },
+    "tolerance_px": {
+      "visible": 5,
+      "occluded": 20
+    },
+    "errors_per_face": {
+      "g01-c1@143": 0,
+      "g01-c1@24": 0,
+      "g01-c1@292": 0
+    }
+  }
+}

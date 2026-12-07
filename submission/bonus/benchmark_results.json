@@ -1,0 +1,530 @@
+{
+  "bonus_a_geometry": {
+    "summary": {
+      "n_cases": 26,
+      "tp": 13,
+      "fp": 1,
+      "fn": 1,
+      "tn": 11,
+      "precision": 0.9286,
+      "recall": 0.9286,
+      "f1": 0.9286,
+      "fpr": 0.0833,
+      "fp_cases": [
+        "G_VAL_12_extreme_profile_fold"
+      ],
+      "fn_cases": [
+        "G_INV_14_subtol_inner_excursion"
+      ],
+      "mean_runtime_ms": 1.321
+    },
+    "cases": [
+      {
+        "id": "G_VAL_01",
+        "desc": "valid frontal/tilted scale=0.35 roll=0",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.789
+      },
+      {
+        "id": "G_VAL_02",
+        "desc": "valid frontal/tilted scale=1.0 roll=0",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.846
+      },
+      {
+        "id": "G_VAL_03",
+        "desc": "valid frontal/tilted scale=2.5 roll=0",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.459
+      },
+      {
+        "id": "G_VAL_04",
+        "desc": "valid frontal/tilted scale=1.0 roll=22",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.069
+      },
+      {
+        "id": "G_VAL_05",
+        "desc": "valid frontal/tilted scale=1.0 roll=-25",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.069
+      },
+      {
+        "id": "G_VAL_06",
+        "desc": "valid frontal/tilted scale=0.5 roll=15",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.384
+      },
+      {
+        "id": "G_VAL_07_T06_closed_all",
+        "desc": "valid closed eyes + closed lips (T06)",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.514
+      },
+      {
+        "id": "G_VAL_08_T06_closed_scaled_tilted",
+        "desc": "valid closed eyes + closed lips scaled 2.4x tilted",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.98
+      },
+      {
+        "id": "G_VAL_09_wide_yawn",
+        "desc": "valid wide yawn mouth",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.793
+      },
+      {
+        "id": "G_VAL_10_mask_outside",
+        "desc": "valid masked mouth (outside points)",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.323
+      },
+      {
+        "id": "G_VAL_11_hand_occluded_eye",
+        "desc": "valid occluded eye with estimated coordinates",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.474
+      },
+      {
+        "id": "G_VAL_12_extreme_profile_fold",
+        "desc": "adversarial valid extreme profile wrap-back (expected FP stress test)",
+        "expected_positive": false,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 1.148
+      },
+      {
+        "id": "G_INV_01_T07_eye_top_bot_swap",
+        "desc": "swapped p16<->p20 on open eye (T07)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING"
+        ],
+        "runtime_ms": 5.979
+      },
+      {
+        "id": "G_INV_02_T07_eye_swap_small_scale",
+        "desc": "swapped p16<->p20 at 0.35x scale",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING"
+        ],
+        "runtime_ms": 0.79
+      },
+      {
+        "id": "G_INV_03_T07_right_eye_swap_large_scale",
+        "desc": "swapped p23<->p25 at 3.0x scale",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING",
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 0.742
+      },
+      {
+        "id": "G_INV_04_T07_closed_eye_order_swap",
+        "desc": "swapped p15<->p17 on flat closed eye",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 0.984
+      },
+      {
+        "id": "G_INV_05_eye_corners_inverted",
+        "desc": "inverted eye corners p14<->p18",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING",
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 1.32
+      },
+      {
+        "id": "G_INV_06_eyebrow_order_swap",
+        "desc": "swapped eyebrow IDs p1<->p3",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING",
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 1.101
+      },
+      {
+        "id": "G_INV_07_nose_order_swap",
+        "desc": "swapped nose bridge IDs p11<->p13",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 1.083
+      },
+      {
+        "id": "G_INV_08_outer_lip_bowtie",
+        "desc": "swapped p32<->p40 creating bowtie crossing",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING"
+        ],
+        "runtime_ms": 0.98
+      },
+      {
+        "id": "G_INV_09_mouth_corners_inverted",
+        "desc": "inverted mouth corners p30<->p36",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_EDGE_CROSSING",
+          "X_GEOM_ID_ORDER"
+        ],
+        "runtime_ms": 0.773
+      },
+      {
+        "id": "G_INV_10_T08_inner_out_scale_0.4",
+        "desc": "inner lip p44 outside outer lip at 0.4x scale (T08)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_INNER_OUTSIDE_OUTER"
+        ],
+        "runtime_ms": 1.634
+      },
+      {
+        "id": "G_INV_11_T08_inner_out_scale_1.0",
+        "desc": "inner lip p44 outside outer lip at 1.0x scale (T08)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_INNER_OUTSIDE_OUTER"
+        ],
+        "runtime_ms": 0.984
+      },
+      {
+        "id": "G_INV_12_T08_inner_out_scale_2.8",
+        "desc": "inner lip p44 outside outer lip at 2.8x scale (T08)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_INNER_OUTSIDE_OUTER"
+        ],
+        "runtime_ms": 1.797
+      },
+      {
+        "id": "G_INV_13_T08_closed_lip_inner_excursion",
+        "desc": "closed lips with inner lip p48 misplaced below slit",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_GEOM_INNER_OUTSIDE_OUTER"
+        ],
+        "runtime_ms": 1.184
+      },
+      {
+        "id": "G_INV_14_subtol_inner_excursion",
+        "desc": "subtle 1.5px inner lip excursion inside 2% margin (expected FN stress test)",
+        "expected_positive": true,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 2.137
+      }
+    ]
+  },
+  "bonus_c_eye_signal": {
+    "summary": {
+      "n_cases": 18,
+      "tp": 8,
+      "fp": 2,
+      "fn": 2,
+      "tn": 6,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "fpr": 0.25,
+      "fp_cases": [
+        "E_VAL_07_narrow_open_eye_stress",
+        "E_VAL_08_frequent_short_blinks_stress"
+      ],
+      "fn_cases": [
+        "E_INV_09_deadband_subtle_mismatch",
+        "E_INV_10_short_missed_event_below_15pct"
+      ],
+      "mean_runtime_ms": 1.127
+    },
+    "cases": [
+      {
+        "id": "E_VAL_01_open_consistent",
+        "desc": "open landmarks + open state, 100% coverage",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 2.514
+      },
+      {
+        "id": "E_VAL_02_closed_consistent_with_event",
+        "desc": "closed landmarks + closed state + event",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.617
+      },
+      {
+        "id": "E_VAL_03_T18_occluded_eye_none",
+        "desc": "occluded eyelid point -> EAR=None, no mismatch (T18)",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.588
+      },
+      {
+        "id": "E_VAL_04_T18_sunglasses_outside",
+        "desc": "outside eye points -> EAR=None (T18)",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.511
+      },
+      {
+        "id": "E_VAL_05_half_eye_deadband",
+        "desc": "half-closed eye EAR~0.18 with eye_left=half",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.142
+      },
+      {
+        "id": "E_VAL_06_coverage_85pct_ok",
+        "desc": "85% valid eye coverage passes threshold",
+        "expected_positive": false,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.448
+      },
+      {
+        "id": "E_VAL_07_narrow_open_eye_stress",
+        "desc": "naturally narrow open eye EAR=0.123 (expected FP stress test)",
+        "expected_positive": false,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_EAR_MISMATCH"
+        ],
+        "runtime_ms": 1.26
+      },
+      {
+        "id": "E_VAL_08_frequent_short_blinks_stress",
+        "desc": "12 rapid 7-frame blinks, 0 events (expected FP review flag)",
+        "expected_positive": false,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_PERCLOS_EVENT_GAP"
+        ],
+        "runtime_ms": 0.715
+      },
+      {
+        "id": "E_INV_01_ear_closed_state_open",
+        "desc": "EAR=0.00 vs eye_left=open contradiction",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_EAR_MISMATCH"
+        ],
+        "runtime_ms": 1.171
+      },
+      {
+        "id": "E_INV_02_ear_open_state_closed",
+        "desc": "EAR=0.31 vs eye=closed contradiction",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_EAR_MISMATCH"
+        ],
+        "runtime_ms": 0.949
+      },
+      {
+        "id": "E_INV_03_ear_mismatch_scaled_tilted",
+        "desc": "right eye mismatch at 2.5x scale & -20 deg roll",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_EAR_MISMATCH"
+        ],
+        "runtime_ms": 0.821
+      },
+      {
+        "id": "E_INV_04_T18_zero_denom",
+        "desc": "visible eye corners collapsed -> EAR=None invalid denominator (T18)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_EAR_INVALID"
+        ],
+        "runtime_ms": 0.409
+      },
+      {
+        "id": "E_INV_05_T19_coverage_75pct",
+        "desc": "75% coverage < 80% -> PERCLOS insufficient (T19)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_PERCLOS_LOW_COVERAGE"
+        ],
+        "runtime_ms": 0.648
+      },
+      {
+        "id": "E_INV_06_T19_outside_coverage_58pct",
+        "desc": "58% coverage due to outside track -> insufficient (T19)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_PERCLOS_LOW_COVERAGE"
+        ],
+        "runtime_ms": 0.946
+      },
+      {
+        "id": "E_INV_07_T19_zero_valid_frames",
+        "desc": "0 valid eye frames -> insufficient (T19)",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_PERCLOS_LOW_COVERAGE"
+        ],
+        "runtime_ms": 0.892
+      },
+      {
+        "id": "E_INV_08_perclos_high_no_event",
+        "desc": "18.8% closed frames (90f) with 0 eyes_closed events",
+        "expected_positive": true,
+        "predicted_positive": true,
+        "rules": [
+          "X_EYE_PERCLOS_EVENT_GAP"
+        ],
+        "runtime_ms": 0.641
+      },
+      {
+        "id": "E_INV_09_deadband_subtle_mismatch",
+        "desc": "subtle eye_left=closed with EAR=0.218 inside deadband (expected FN)",
+        "expected_positive": true,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 0.896
+      },
+      {
+        "id": "E_INV_10_short_missed_event_below_15pct",
+        "desc": "missed 20f event (4.2% PERCLOS < 15% review threshold, expected FN)",
+        "expected_positive": true,
+        "predicted_positive": false,
+        "rules": [],
+        "runtime_ms": 1.111
+      }
+    ]
+  },
+  "public_fixtures_control": {
+    "fx_clean": {
+      "geometry_flags": 0,
+      "eye_signal_flags": 0,
+      "ear_summary": [
+        {
+          "clip_id": "fx01",
+          "source_frame": "20",
+          "face_uid": "f1",
+          "ear_left": 0.3214,
+          "ear_left_status": "ok",
+          "ear_right": 0.3214,
+          "ear_right_status": "ok"
+        },
+        {
+          "clip_id": "fx01",
+          "source_frame": "70",
+          "face_uid": "f1",
+          "ear_left": 0.3214,
+          "ear_left_status": "ok",
+          "ear_right": 0.3214,
+          "ear_right_status": "ok"
+        }
+      ],
+      "perclos_summary": {
+        "fx01": {
+          "clip_id": "fx01",
+          "total_frames": 120,
+          "valid_frames": 110,
+          "closed_frames": 24,
+          "coverage": 0.9166666666666666,
+          "perclos_proxy": 0.21818181818181817,
+          "status": "proxy_short_clip",
+          "duration_s": 4.0,
+          "is_short_clip_proxy": true,
+          "caveat": "Short clip (4.0s < 60s): PERCLOS proxy only; do NOT interpret as standard 60s NHTSA PERCLOS."
+        }
+      }
+    },
+    "fx_corrupt": {
+      "geometry_flags": 0,
+      "eye_signal_flags": 0,
+      "ear_summary": [
+        {
+          "clip_id": "fx01",
+          "source_frame": "20",
+          "face_uid": "f1",
+          "ear_left": 0.3214,
+          "ear_left_status": "ok",
+          "ear_right": null,
+          "ear_right_status": "missing_or_not_visible"
+        },
+        {
+          "clip_id": "fx01",
+          "source_frame": "70",
+          "face_uid": "f1",
+          "ear_left": 0.3214,
+          "ear_left_status": "ok",
+          "ear_right": 0.3214,
+          "ear_right_status": "ok"
+        }
+      ],
+      "perclos_summary": {
+        "fx01": {
+          "clip_id": "fx01",
+          "total_frames": 120,
+          "valid_frames": 110,
+          "closed_frames": 27,
+          "coverage": 0.9166666666666666,
+          "perclos_proxy": 0.24545454545454545,
+          "status": "proxy_short_clip",
+          "duration_s": 4.0,
+          "is_short_clip_proxy": true,
+          "caveat": "Short clip (4.0s < 60s): PERCLOS proxy only; do NOT interpret as standard 60s NHTSA PERCLOS."
+        }
+      }
+    }
+  }
+}
